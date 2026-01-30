@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+@theme {
+  --color-zinc-950: #050505;
+  --color-zinc-900: #0a0a0b;
+  --color-zinc-800: #141417;
+  --color-zinc-400: #88888e;
+}
+
+@layer base {
+  body {
+    @apply bg-[#050505] text-zinc-400 antialiased selection:bg-white/10;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+:root {
+  --bg: #050505;
+  --surface: #0a0a0b;
+  --muted: #52525b;
+}
+
+html,
+body,
+#__next {
+  height: 100%;
+}
+
+.container {
+  @apply max-w-6xl mx-auto px-6;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  border-radius: 12px;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.01);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.organic-gradient {
+  background: radial-gradient(circle at 50% -20%, rgba(255, 255, 255, 0.05), transparent);
+}
